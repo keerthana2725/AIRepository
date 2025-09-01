@@ -1,0 +1,251 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Keerthana Events - Event Management Startup</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: #fff;
+      color: #333;
+      scroll-behavior: smooth;
+    }
+
+    nav {
+      position: fixed;
+      width: 100%;
+      background: rgba(0, 0, 0, 0.75);
+      color: white;
+      padding: 15px 0;
+      text-align: center;
+      z-index: 1000;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 20px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1rem;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #f39c12;
+    }
+
+    header {
+      background: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1600&q=80') no-repeat center center/cover;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: white;
+      padding: 0 20px;
+      flex-direction: column;
+      box-shadow: inset 0 0 0 1000px rgba(0,0,0,0.5);
+    }
+
+    header h1 {
+      font-size: 3.5rem;
+      margin: 0;
+      letter-spacing: 3px;
+    }
+
+    header p {
+      font-size: 1.4rem;
+      margin-top: 15px;
+      font-weight: 300;
+    }
+
+    section {
+      max-width: 1000px;
+      margin: 80px auto;
+      padding: 0 20px;
+    }
+
+    h2 {
+      text-align: center;
+      font-weight: 600;
+      margin-bottom: 40px;
+      font-size: 2.2rem;
+      color: #222;
+    }
+
+    #about p {
+      font-size: 1.1rem;
+      line-height: 1.6;
+      max-width: 700px;
+      margin: 0 auto;
+      text-align: center;
+      color: #555;
+    }
+
+    .services {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 30px;
+    }
+
+    .service-card {
+      background: #f9f9f9;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      padding: 25px;
+      flex: 1 1 280px;
+      max-width: 300px;
+      text-align: center;
+      transition: transform 0.3s ease;
+    }
+
+    .service-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+    }
+
+    .service-card img {
+      width: 100%;
+      border-radius: 8px;
+      margin-bottom: 15px;
+      object-fit: cover;
+      height: 180px;
+    }
+
+    .service-card h3 {
+      margin-bottom: 12px;
+      color: #f39c12;
+    }
+
+    .portfolio {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .portfolio img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease;
+      cursor: pointer;
+    }
+
+    .portfolio img:hover {
+      transform: scale(1.05);
+    }
+
+    #contact {
+      background: #f9f9f9;
+      padding: 40px 20px;
+      border-radius: 12px;
+      text-align: center;
+      max-width: 500px;
+      margin: 0 auto 80px;
+    }
+
+    #contact p {
+      font-size: 1.1rem;
+      margin: 10px 0;
+    }
+
+    #contact a {
+      color: #f39c12;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    footer {
+      background: #222;
+      color: #ccc;
+      text-align: center;
+      padding: 20px 10px;
+      font-size: 0.9rem;
+    }
+
+    @media(max-width: 600px){
+      header h1 {
+        font-size: 2.2rem;
+      }
+      header p {
+        font-size: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#portfolio">Gallery</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <header>
+    <h1>Keerthana Events</h1>
+    <p>Your Dream Event, Perfectly Planned</p>
+  </header>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p>
+      Keerthana's Event Management is a full-service event planning startup specializing in elegant, unforgettable events.
+      From weddings and corporate functions to private parties, we bring your vision to life with style and precision.
+    </p>
+  </section>
+
+  <section id="services">
+    <h2>Our Services</h2>
+    <div class="services">
+      <div class="service-card">
+        <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=600&q=80" alt="Weddings" />
+        <h3>Weddings</h3>
+        <p>Elegant and memorable weddings tailored to your love story.</p>
+      </div>
+      <div class="service-card">
+        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=600&q=80" alt="Corporate Events" />
+        <h3>Corporate Events</h3>
+        <p>Professional event planning for seminars, product launches, and more.</p>
+      </div>
+      <div class="service-card">
+        <img src="https://images.unsplash.com/photo-1520975693542-9cc23a822d97?auto=format&fit=crop&w=600&q=80" alt="Birthday Parties" />
+        <h3>Birthday Parties</h3>
+        <p>Fun, themed parties designed for all age groups.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="portfolio">
+    <h2>Gallery</h2>
+    <div class="portfolio">
+      <img src="https://images.unsplash.com/photo-1486308510493-cb57a99a49ee?auto=format&fit=crop&w=600&q=80" alt="Wedding Decor" />
+      <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=600&q=80" alt="Event Party" />
+      <img src="https://images.unsplash.com/photo-1531058020387-c32a4a929e22?auto=format&fit=crop&w=600&q=80" alt="Corporate Event" />
+      <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=600&q=80" alt="Birthday Celebration" />
+      <img src="https://images.unsplash.com/photo-1518609878373-06d740f60d8b?auto=format&fit=crop&w=600&q=80" alt="Event Guests" />
+      <img src="https://images.unsplash.com/photo-1523986371872-9d3ba2e2f6f3?auto=format&fit=crop&w=600&q=80" alt="Floral Decoration" />
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: <a href="mailto:contact@keerthanaevents.com">contact@keerthanaevents.com</a></p>
+    <p>Phone: +91 98765 43210</p>
+    <p>Instagram: <a href="https://instagram.com/keerthanaevents" target="_blank">@keerthanaevents</a></p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Keerthana Events. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
+
